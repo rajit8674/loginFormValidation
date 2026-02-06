@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Animated Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-card">
+  <h2>Form Validation</h2>
+
+  <form id="loginForm">
+    <div class="field">
+      <input type="text" id="email" required>
+      <label>Email</label>
+      <small class="error" id="emailError"></small>
+    </div>
+
+    <div class="field">
+      <input type="password" id="password" required>
+      <label>Password</label>
+      <small class="error" id="passwordError"></small>
+    </div>
+
+    <button type="submit">Login</button>
+    <p class="success" id="successMsg"></p>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
